@@ -1,7 +1,7 @@
 {
-  "version": "0.2.6",
-  "url": "https://gitee.com/zqan/xiying-release/releases/download/xiying-android-0.2.6/xiying-android-0.2.6-arm64.apk",
-  "sha256": "0ae193fee40fa9b1c5f203c6f8435802b04a5d9f6125f112fa7b0295e9487999",
-  "size": 24639670,
-  "notes": "看剧时切到设置、直播等页面会自动暂停并记住当前线路、剧集与时间点，点回点播从原线路原时间点继续播放；点回直播恢复刚才频道；主动返回或点具体分类清除播放记录。含关于页自动更新、点播连续播放与下载本集。"
+  "version": "0.2.7",
+  "url": "https://gitee.com/zqan/xiying-release/releases/download/xiying-android-0.2.7/xiying-android-0.2.7-arm64.apk",
+  "sha256": "5998b440c377a979e5302db4caaa0252f2da39c861bd781e7b3476f74fd9e016",
+  "size": 24787126,
+  "notes": "点播新增智能适配与多线程缓存：HLS 分片 4 路并发预取并写入本机 LRU 磁盘缓存（默认上限 512MB），多码率自动适配清晰度上限；线路加载失败或缓冲 12 秒无进展时自动切换同剧集其他可用线路并从原时间点续播，手动换源保留当前进度。含 0.2.6 播放页恢复、连续播放、下载本集与自动更新。"
 }
