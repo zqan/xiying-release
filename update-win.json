@@ -1,7 +1,7 @@
 {
-  "version": "0.2.5",
-  "url": "https://gitee.com/zqan/xiying-release/releases/download/xiying-0.2.5/xiying-0.2.5-win64-setup.exe",
-  "sha256": "427e1378aaf716c99081665d36baaa11f32e5b478e2cabe4ad836bfcae6284b7",
-  "size": 7663615,
-  "notes": "左侧最下方新增「关于」页，自动更新移到「关于 → 自动更新」；点播播放页新增连续播放（播完自动下一集）、下一集按钮与下载本集（直链/HLS 含加密分片）；自动更新清单与成品迁移到汐影公开成品仓库。"
+  "version": "0.2.6",
+  "url": "https://gitee.com/zqan/xiying-release/releases/download/xiying-0.2.6/xiying-0.2.6-win64-setup.exe",
+  "sha256": "13953051634d93f5ba28bd96f117a1b43f6d7fe0152bacc96d0d47ae7a3011f8",
+  "size": 7665523,
+  "notes": "看剧时切到设置、直播等页面会自动暂停并记住当前线路、剧集与时间点，点回点播从原线路原时间点继续播放；点回直播恢复刚才频道；主动返回或点具体分类清除播放记录。含关于页自动更新、点播连续播放与下载本集。"
 }
