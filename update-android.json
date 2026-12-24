@@ -1,0 +1,7 @@
+{
+  "version": "0.2.5",
+  "url": "https://gitee.com/zqan/xiying-release/releases/download/xiying-android-0.2.5/xiying-android-0.2.5-arm64.apk",
+  "sha256": "3762ceb79da4f466d66cf36a916f5f514c86cdd124d7cc724c2a47962204be08",
+  "size": 24635574,
+  "notes": "左侧最下方新增「关于」页，自动更新移到「关于 → 自动更新」；点播播放页新增连续播放（播完自动下一集）、下一集按钮与下载本集（直链/HLS 含加密分片，保存到 Download/汐影）；自动更新清单与成品迁移到汐影公开成品仓库。"
+}
