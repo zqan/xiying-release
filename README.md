@@ -6,12 +6,12 @@
 
 | 平台 | 下载 | 说明 |
 | --- | --- | --- |
-| Windows x64 安装版 | 代理：[xiying-0.2.9-win64-setup.exe](https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-0.2.9/xiying-0.2.9-win64-setup.exe)<br>直链：[xiying-0.2.9-win64-setup.exe](https://github.com/zqan/xiying-release/releases/download/xiying-0.2.9/xiying-0.2.9-win64-setup.exe) | 默认安装到 `D:\Program Files\汐影\`，自动创建桌面/开始菜单快捷方式 |
+| Windows x64 安装版 | 代理：[xiying-0.2.9-win64-setup.exe](https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-0.2.9/xiying-0.2.9-win64-setup.exe)<br>直链：[xiying-0.2.9-win64-setup.exe](https://github.com/zqan/xiying-release/releases/download/xiying-0.2.9/xiying-0.2.9-win64-setup.exe) | per-user 当前用户安装到 `%LOCALAPPDATA%\Programs\汐影\`，自动创建当前用户桌面/开始菜单快捷方式，无需管理员权限与 UAC |
 | Android arm64 | 代理：[xiying-android-0.2.9-arm64.apk](https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.9/xiying-android-0.2.9-arm64.apk)<br>直链：[xiying-android-0.2.9-arm64.apk](https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.9/xiying-android-0.2.9-arm64.apk) | 仅 arm64（versionCode 2011），版本号与电脑版统一 |
 
 校验值见对应 Release 的 `.sha256` 附件或下方自动更新清单。
 
-- Windows SHA256：`613cc331555289afe57a648f263e8103c19f3d8d9aa7c5a31933586c0c371d90`
+- Windows SHA256：`3b59a31f74d6045f6bffed4e678b0fccbcf4fd9e26476104b54c20e4c5e629d7`
 - Android SHA256：`a73bc0a2f7aae6184f4ec7da584dd150c159afbe71e54a03a4ede088bdef8f6a`
 
 ## 自动更新清单
@@ -31,6 +31,7 @@
 - **主题与界面**：新增浅色/跟随系统主题（首屏防闪烁）与完整浅色样式；界面去品牌并新增开源借鉴声明；直播与点播细节优化。
 - **首页与配置**：点播首页持久化缓存与启动预热，首次抓取 3.5 秒上限并提前结束；TVBox 预设更新至 17 条（新增易明TVBox、Lightconer单仓、Jovian聚合、SubHub聚合），修复导入刷新等待锁与 `sites_total`；配置导入白名单加入 `vod.*`，可恢复 `vod.history_max`；播放页复用详情缓存，失败重试并提示，收藏状态同步写回缓存。
 - **更新通道**：自动更新默认清单切换至 GitHub Pages 升级站 `zqan/xiaogongju`（`update-win.json` / `update-android.json`），下载走 ghproxy.io 代理的 GitHub 成品直链并保留原始直链明文。
+- **Windows 安装器**：改为 per-user 当前用户安装，默认 `%LOCALAPPDATA%\Programs\汐影\`，`PrivilegesRequired=lowest`、仅当前用户快捷方式与 HKCU 卸载项，安装/覆盖更新零 UAC。
 
 ## 工具索引
 
