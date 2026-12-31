@@ -29,4 +29,4 @@
 
 ## 工具索引
 
-小工具仓库维护全部工具索引与直链：<https://gitee.com/zqan/xiaogongju>
+工具索引与全部工具直链：<https://zqan.github.io/xiaogongju/>（镜像：<https://zqan.pages.dev/>）
