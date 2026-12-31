@@ -13,10 +13,10 @@
 
 ## 自动更新清单
 
-版本清单统一托管在本仓库，客户端经 ghproxy.io 代理读取 GitHub raw（Gitee 已废弃）：
+版本清单统一托管在 GitHub Pages 升级站 `zqan/xiaogongju`（`main` 分支）：
 
-- Windows：<https://ghproxy.io/https://raw.githubusercontent.com/zqan/xiying-release/master/update-win.json>（GitHub 直链：<https://raw.githubusercontent.com/zqan/xiying-release/master/update-win.json>）
-- Android：<https://ghproxy.io/https://raw.githubusercontent.com/zqan/xiying-release/master/update-android.json>（GitHub 直链：<https://raw.githubusercontent.com/zqan/xiying-release/master/update-android.json>）
+- Windows：<https://zqan.github.io/xiaogongju/update-win.json>（镜像：<https://zqan.pages.dev/update-win.json>）
+- Android：<https://zqan.github.io/xiaogongju/update-android.json>（镜像：<https://zqan.pages.dev/update-android.json>）
 清单中的成品下载地址指向 `https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/...`。客户端「关于 → 自动更新」读取清单，下载成品并校验 SHA256 后覆盖安装；安卓端下载 APK 后调起系统安装器。
 
 ## 本版更新（0.2.8）
