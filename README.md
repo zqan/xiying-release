@@ -2,14 +2,17 @@
 
 影视点播聚合 + 电视直播（Windows 安装版 / Android 版）的成品发布仓库：成品与校验文件通过 GitHub Releases 发布，自动更新清单随仓库维护；源码在私有仓库 `zqan/xiying`，不在本仓库公开。
 
-## 最新版本 v0.2.8
+## 最新版本 v0.2.9
 
 | 平台 | 下载 | 说明 |
 | --- | --- | --- |
-| Windows x64 安装版 | 代理：[xiying-0.2.8-win64-setup.exe](https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-0.2.8/xiying-0.2.8-win64-setup.exe)<br>直链：[xiying-0.2.8-win64-setup.exe](https://github.com/zqan/xiying-release/releases/download/xiying-0.2.8/xiying-0.2.8-win64-setup.exe) | 默认安装到 `D:\Program Files\汐影\`，自动创建桌面/开始菜单快捷方式 |
-| Android arm64 | 代理：[xiying-android-0.2.8-arm64.apk](https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.8/xiying-android-0.2.8-arm64.apk)<br>直链：[xiying-android-0.2.8-arm64.apk](https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.8/xiying-android-0.2.8-arm64.apk) | 仅 arm64（versionCode 2010），版本号与电脑版统一 |
+| Windows x64 安装版 | 代理：[xiying-0.2.9-win64-setup.exe](https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-0.2.9/xiying-0.2.9-win64-setup.exe)<br>直链：[xiying-0.2.9-win64-setup.exe](https://github.com/zqan/xiying-release/releases/download/xiying-0.2.9/xiying-0.2.9-win64-setup.exe) | 默认安装到 `D:\Program Files\汐影\`，自动创建桌面/开始菜单快捷方式 |
+| Android arm64 | 代理：[xiying-android-0.2.9-arm64.apk](https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.9/xiying-android-0.2.9-arm64.apk)<br>直链：[xiying-android-0.2.9-arm64.apk](https://github.com/zqan/xiying-release/releases/download/xiying-android-0.2.9/xiying-android-0.2.9-arm64.apk) | 仅 arm64（versionCode 2011），版本号与电脑版统一 |
 
 校验值见对应 Release 的 `.sha256` 附件或下方自动更新清单。
+
+- Windows SHA256：`613cc331555289afe57a648f263e8103c19f3d8d9aa7c5a31933586c0c371d90`
+- Android SHA256：`a73bc0a2f7aae6184f4ec7da584dd150c159afbe71e54a03a4ede088bdef8f6a`
 
 ## 自动更新清单
 
@@ -17,15 +20,17 @@
 
 - Windows：<https://zqan.github.io/xiaogongju/update-win.json>（镜像：<https://zqan.pages.dev/update-win.json>）
 - Android：<https://zqan.github.io/xiaogongju/update-android.json>（镜像：<https://zqan.pages.dev/update-android.json>）
-清单中的成品下载地址指向 `https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/...`。客户端「关于 → 自动更新」读取清单，下载成品并校验 SHA256 后覆盖安装；安卓端下载 APK 后调起系统安装器。
 
-## 本版更新（0.2.8）
+清单中的成品下载地址指向 `https://ghproxy.io/https://github.com/zqan/xiying-release/releases/download/...`，并保留 GitHub 原始直链。客户端「关于 → 自动更新」读取清单，下载成品并校验 SHA256 后覆盖安装；安卓端下载 APK 后调起系统安装器。
 
-- **双端界面重设计**：桌面采用 macOS 深色风格（毛玻璃侧栏、大标题、海报墙首页、胶囊按钮），手机采用 iOS 风格（三列海报、两列直播网格、底部悬浮标签栏与底部抽屉向导）。
-- **首次启动向导**：可多选内置 TVBox 源或填写多个自定义订阅地址一次导入；TVBox 预设移除失效地址。
-- **点播增强**：聚合搜索与搜索历史、独立收藏/历史页、分集进度记忆与已看/未看筛选、时间点书签、字幕偏移/样式/位置/外挂拖放、画面比例/旋转/镜像/亮度/对比度/饱和度、截图/复制画面/画中画、单集循环/自动连播倒计时/防误触锁定、线路测速一键切最快、HLS 多音轨/内嵌字幕/多码率、下载管理搜索/排序/筛选/批量重试/暂停恢复与本地播放。
-- **直播增强**：收藏/最近/排序/智能搜索/只切收藏切台/当前频道高亮/完整 EPG 与自动换档/断流重连。
-- **设置增强**：本机偏好备份导入与清空、云端更新检测。
+## 本版更新（0.2.9）
+
+- **页面记忆与缓存**：双端页面记住返回滚动位置、筛选与已加载内容；首页 DOM 缓存、详情 5 分钟缓存、直播频道与 EPG 缓存及预取去重，返回秒开；首页支持手动刷新。
+- **点播增强**：流式聚合搜索（NDJSON 边收边渲染与进度）、首页缓存 TTL 5 分钟 + 过期后台刷新 + 并发合并、静态资源 ETag/304；观看记录自动清理（`vod.history_max`）；默认片头/片尾跳过、中段跳过与撤销、快捷键、同名资源同步、边界微调、试跳与进度轨道着色；收藏追更检查；搜索海报/列表视图；跨站自动换源续播；内置 HLS 广告分片过滤及设置开关；HLS 预缓冲优化。
+- **直播增强**：直播源探测提速（96 并发、同 host 熔断、目标去重、专用探测客户端）；修复刷新互斥、全失败保留旧频道、间隔钳制、HLS 子清单识别、请求头透传、BOM、EPG 多地址与节目截断等问题；直播分组自定义排序与隐藏；直播观看历史开关。
+- **主题与界面**：新增浅色/跟随系统主题（首屏防闪烁）与完整浅色样式；界面去品牌并新增开源借鉴声明；直播与点播细节优化。
+- **首页与配置**：点播首页持久化缓存与启动预热，首次抓取 3.5 秒上限并提前结束；TVBox 预设更新至 17 条（新增易明TVBox、Lightconer单仓、Jovian聚合、SubHub聚合），修复导入刷新等待锁与 `sites_total`；配置导入白名单加入 `vod.*`，可恢复 `vod.history_max`；播放页复用详情缓存，失败重试并提示，收藏状态同步写回缓存。
+- **更新通道**：自动更新默认清单切换至 GitHub Pages 升级站 `zqan/xiaogongju`（`update-win.json` / `update-android.json`），下载走 ghproxy.io 代理的 GitHub 成品直链并保留原始直链明文。
 
 ## 工具索引
 
